@@ -451,8 +451,12 @@
     "id": "7f482fb2c167",
     "title": "Composio Newsletter #4 | Composio",
     "source": "newsletter.composio.dev",
-    "category": "",
-    "style": [],
+    "category": "Website Design",
+    "style": [
+      "Dark",
+      "Marketing",
+      "Minimal"
+    ],
     "sourceUrl": "https://newsletter.composio.dev/issues/04",
     "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/7f482fb2c167/composio-newsletter-4-composio.jpg",
     "videoUrl": "",
@@ -463,7 +467,7 @@
     "id": "be0583be88a2",
     "title": "Framer Updates: Harness 2",
     "source": "framer.com",
-    "category": "",
+    "category": "Tools",
     "style": [
       "Animation"
     ],
