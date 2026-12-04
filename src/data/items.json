@@ -1,5 +1,20 @@
 [
   {
+    "id": "db35e3f124ec",
+    "title": "Amie - AI Note Taker",
+    "source": "amie.so",
+    "category": "Website Design",
+    "style": [
+      "Minimal",
+      "Marketing"
+    ],
+    "sourceUrl": "https://amie.so/",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/db35e3f124ec/amie-ai-note-taker.jpg",
+    "videoUrl": "",
+    "curationNote": "no bullshir design",
+    "publishedDate": "2026-12-02"
+  },
+  {
     "id": "74548a590d14",
     "title": "blurry background fastino",
     "source": "@studiobakers",
@@ -59,6 +74,36 @@
     "publishedDate": "2026-12-02"
   },
   {
+    "id": "85af042e9c89",
+    "title": "Nothing | UK",
+    "source": "nothing.tech",
+    "category": "Website Design",
+    "style": [
+      "Generative",
+      "Marketing"
+    ],
+    "sourceUrl": "https://nothing.tech/",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/85af042e9c89/nothing-uk.jpg",
+    "videoUrl": "",
+    "curationNote": "photo heavy modern techie marketing website",
+    "publishedDate": "2026-12-02"
+  },
+  {
+    "id": "e41218a8b289",
+    "title": "Rebuilding my website",
+    "source": "@iamerrormade",
+    "category": "Website Design",
+    "style": [
+      "Animation",
+      "Minimal"
+    ],
+    "sourceUrl": "https://x.com/iamerrormade/status/2125942851519348945",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/e41218a8b289/rebuilding-my-website.jpg",
+    "videoUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/e41218a8b289/rebuilding-my-website.mp4",
+    "curationNote": "love these minimal controllers!",
+    "publishedDate": "2026-12-02"
+  },
+  {
     "id": "69b55e1dde17",
     "title": "some cool logos",
     "source": "@zzzzshawn",
@@ -72,6 +117,22 @@
     "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/69b55e1dde17/some-cool-logos.jpg",
     "videoUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/69b55e1dde17/some-cool-logos.mp4",
     "curationNote": "always loved the used of logo marks as a windows to a different world. a good example of that",
+    "publishedDate": "2026-12-02"
+  },
+  {
+    "id": "76b445bdb1b1",
+    "title": "Some micrographics from Woven.",
+    "source": "@kraigdesigns",
+    "category": "Illustration",
+    "style": [
+      "Colourful",
+      "Minimal",
+      "Marketing"
+    ],
+    "sourceUrl": "https://x.com/kraigdesigns/status/2125922810145235218",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/76b445bdb1b1/some-micrographics-from-woven.jpg",
+    "videoUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/76b445bdb1b1/some-micrographics-from-woven.mp4",
+    "curationNote": "just various interesting shapes",
     "publishedDate": "2026-12-02"
   },
   {
