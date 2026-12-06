@@ -1,5 +1,39 @@
 [
   {
+    "id": "913a90ae500b",
+    "title": "SPACES",
+    "source": "spaces.is",
+    "category": "Website Design",
+    "style": [
+      "Minimal",
+      "Dark",
+      "Editorial"
+    ],
+    "sourceUrl": "https://spaces.is/",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/913a90ae500b/spaces.jpg",
+    "videoUrl": "",
+    "curationNote": "love the large visuals, grid, typography and the colours!",
+    "publishedDate": "2026-12-06"
+  },
+  {
+    "id": "0e4b1f6122ba",
+    "title": "Sunflower. An inbox that works, for you.",
+    "source": "sunflower.me",
+    "category": "Website Design",
+    "style": [
+      "Animation",
+      "Colourful",
+      "Minimal",
+      "Generative",
+      "Marketing"
+    ],
+    "sourceUrl": "https://sunflower.me/",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/0e4b1f6122ba/sunflower-an-inbox-that-works-for-you.jpg",
+    "videoUrl": "",
+    "curationNote": "minimal gorgeous design,",
+    "publishedDate": "2026-12-06"
+  },
+  {
     "id": "db35e3f124ec",
     "title": "Amie - AI Note Taker",
     "source": "amie.so",
