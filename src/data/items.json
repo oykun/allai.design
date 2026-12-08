@@ -1,5 +1,20 @@
 [
   {
+    "id": "75e43e8a18c5",
+    "title": "Alan Trotter, unrepentant author of MUSCLE",
+    "source": "alantrotter.com",
+    "category": "Website Design",
+    "style": [
+      "Minimal",
+      "Typographic"
+    ],
+    "sourceUrl": "https://alantrotter.com/",
+    "imageUrl": "https://pub-d7686b7c26dd403187af8d3e6340fc6c.r2.dev/items/75e43e8a18c5/alan-trotter-unrepentant-author-of-muscle.jpg",
+    "videoUrl": "",
+    "curationNote": "dead simple website.",
+    "publishedDate": "2026-12-08"
+  },
+  {
     "id": "ac34ce6f5fdf",
     "title": "grok blobs drawn and animated on crate",
     "source": "@Metagravity0",
